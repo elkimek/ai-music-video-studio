@@ -1,0 +1,78 @@
+{
+  "title": "Your Song Title",
+  "song": "audio/song.wav",
+  "bpm": 124.0,
+  "fps": 24,
+  "trim_first_frames": 2,
+  "master_gain_db": 1.5,
+  "closing_credit": "Optional closing credit text",
+  "character_face_sheet": "refs/character-face-sheet.jpg",
+  "shots": [
+    {
+      "id": "S01",
+      "t0": 0.0,
+      "t1": 5.5,
+      "dur": 5.5,
+      "window_t0": 0.0,
+      "trim_nudge": 0.0,
+      "mode": "r2v",
+      "vocal_role": "silent",
+      "audio_window": "build/audio-windows/S01_silent.wav",
+      "frame": "shots/frames/S01.jpg",
+      "color_group": "01_Daylight",
+      "lyric": "",
+      "prompt": "Slow 50mm f/1.4 push-in through rain-speckled glass onto the subject's eyes. Nobody sings or speaks: lips stay naturally closed throughout.",
+      "ui": {
+        "mode": "dossier",
+        "ticks": true,
+        "top_left": "CHAPTER 01 · OPENING",
+        "sub_left": "LOCATION · TIME",
+        "top_right": "STATUS · STANDBY"
+      }
+    },
+    {
+      "id": "S02",
+      "t0": 5.5,
+      "t1": 11.2,
+      "dur": 5.7,
+      "window_t0": 5.2,
+      "trim_nudge": 0.0,
+      "mode": "r2v",
+      "vocal_role": "lead",
+      "audio_window": "build/audio-windows/S02_vocals_gated.wav",
+      "frame": "shots/frames/S02.jpg",
+      "color_group": "01_Daylight",
+      "lyric": "First lead vocal line here",
+      "prompt": "Intimate 85mm f/1.4 portrait. The subject looks straight into the lens and sings naturally in exact rhythm with the audio.",
+      "ui": {
+        "mode": "dossier",
+        "ticks": true,
+        "top_left": "CHAPTER 01 · VERSE",
+        "sub_left": "",
+        "top_right": "REC · ACTIVE"
+      }
+    },
+    {
+      "id": "S10",
+      "t0": 60.0,
+      "t1": 66.4,
+      "dur": 6.4,
+      "window_t0": 59.8,
+      "trim_nudge": 0.0,
+      "mode": "r2v",
+      "vocal_role": "choir_only",
+      "audio_window": "build/audio-windows/S10_silent.wav",
+      "frame": "shots/frames/S10.jpg",
+      "color_group": "03_Night_Exterior",
+      "lyric": "",
+      "prompt": "Wide-open 35mm Steadicam glide as the subject walks calmly down an empty rain-lit street. Nobody sings or speaks: lips stay naturally closed throughout.",
+      "ui": {
+        "mode": "chorus_clean",
+        "ticks": false,
+        "top_left": "",
+        "sub_left": "",
+        "top_right": ""
+      }
+    }
+  ]
+}
