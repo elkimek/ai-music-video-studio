@@ -9,7 +9,7 @@ Built from real production scars: unified **BF16 `MiniMax-H3 (ref2va)`** on 96 G
 ## Proof of Work — Built With This Playbook
 
 - **Full 4K Music Video (YouTube):** [Watch *Kill Your Customer by Claudia* (4K, 4:47)](https://youtu.be/hFuYuCdFi3o)
-- **Build Story & Thread (X):** *(link coming right after posting)*
+- **Build Story & Thread (X):** [Read the launch post on X (@ElkimXOC)](https://x.com/ElkimXOC/status/2135005509983908142)
 
 > Built in 5 days with zero prior music or video production experience — ~20 hrs hands-on directing/coding, 16.6 hrs cloud GPU video rendering across 75 BF16 takes, ~339 generated stills → 49 beat-locked shots, finished locally in 23.2 seconds in DaVinci Resolve Studio on an RTX 5090.
 
